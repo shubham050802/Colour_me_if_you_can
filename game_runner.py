@@ -1,6 +1,6 @@
 import json
 from game_engine import GraphColoringGame
-from student_template import CSP_AGENT 
+from B22EE064 import B22EE064
 
 class GameRunner:
     """
@@ -93,17 +93,29 @@ class GameRunner:
         return True, "OK"
 
 if __name__ == "__main__":
-    level_file = "level1.json"
-    level_data = {
-      "graph": {"nodes": ["A","B","C","D","E"], "edges": [["A","B"],["B","C"],["C","D"],["D","E"],["E","A"],["A","C"]]},
-      "pre_colored": {}, "colors": ["Red", "Green", "Blue"],
-      "start_node": "A", "visibility_radius": 1
-    }
-    with open(level_file, 'w') as f: json.dump(level_data, f)
 
-    runner = GameRunner(level_file, CSP_AGENT)
-    final_summary = runner.run_game()
+    list = ["level1.json","level2.json","level3.json","level4.json","level5.json","level6.json","level7.json","level8.json","level9.json","level10.json","level11.json","level12.json","level13.json","level14.json","level15.json","level16.json","level17.json","level18.json"]
+    all_summary = []
+    for file in list:
+        level_file = f"test_levels/{file}"
 
-    print("\n" + "="*20 + " FINAL SUMMARY " + "="*20)
-    print(json.dumps(final_summary, indent=2))
+        with open(level_file) as f:
+            df = json.load(f)
+        print(df["name"])
+
+        runner = GameRunner(level_file, B22EE064)
+        final_summary = runner.run_game()
+
+        all_summary.append(final_summary)
+
+        print("\n" + "="*20 + " FINAL SUMMARY " + "="*20)
+        print(json.dumps(final_summary, indent=2))
+
+    for level, summary in zip(list, all_summary):
+        level_file = f"test_levels/{level}"
+        with open(level_file) as f:
+            df = json.load(f)
+        print(df["name"])
+        print(f"Moves: {summary['moves']}, Reassignments: {summary['reassignments']}, Score: {summary['score']}, Correct: {summary['is_correct']}")
+        # print(summary["moves"],["reassignments"],["score"],["is_correct"])
 
