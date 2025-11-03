@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 7: Even Length Cycle (C6)",
+    "description": "A 6-node cycle which is 2-colorable. A good contrast to the 5-node cycle which needs 3 colors.",
+    "graph": {
+        "nodes": ["C1", "C2", "C3", "C4", "C5", "C6"],
+        "edges": [["C1","C2"], ["C2","C3"], ["C3","C4"], ["C4","C5"], ["C5","C6"], ["C6","C1"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "C1",
+    "visibility_radius": 1
+}

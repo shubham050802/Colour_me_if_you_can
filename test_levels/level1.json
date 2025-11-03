@@ -1,0 +1,10 @@
+{"name": "Test Case 1: provided by TA",
+  "graph": {
+    "nodes": ["A", "B", "C", "D", "E"],
+    "edges": [["A","B"], ["B","C"], ["C","D"], ["D","E"], ["E","A"]]
+  },
+  "pre_colored": {"A":"Red"},
+  "colors": ["Red", "Green", "Blue"],
+  "start_node": "B",
+  "visibility_radius": 1
+}

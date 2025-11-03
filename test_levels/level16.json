@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 16: Petersen Graph Fragment (Hard)",
+    "description": "A complex, non-planar graph known to be tricky. Requires 3 colors.",
+    "graph": {
+        "nodes": ["O1", "O2", "O3", "O4", "O5", "I1", "I2", "I3", "I4", "I5"],
+        "edges": [["O1","O2"], ["O2","O3"], ["O3","O4"], ["O4","O5"], ["O5","O1"],["O1","I1"], ["O2","I2"], ["O3","I3"], ["O4","I4"], ["O5","I5"],["I1","I3"], ["I3","I5"], ["I5","I2"], ["I2","I4"], ["I4","I1"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "O1",
+    "visibility_radius": 1
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 9: Disconnected Graph",
+    "description": "Two separate components. Agent must be able to discover both parts.",
+    "graph": {
+        "nodes": ["T1A", "T1B", "T1C", "T2A", "T2B", "T2C"],
+        "edges": [["T1A","T1B"], ["T1B","T1C"], ["T1C","T1A"], ["T2A","T2B"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "T1A",
+    "visibility_radius": 1
+}

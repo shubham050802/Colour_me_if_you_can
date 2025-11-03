@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 10: Barely Enough Colors (Hard)",
+    "description": "A complex graph where the number of colors equals the chromatic number. Forces backtracking.",
+    "graph": {
+        "nodes": ["A", "B", "C", "D", "E", "F"],
+        "edges": [["A","B"], ["A","C"], ["A","D"], ["B","C"], ["B","E"], ["C","F"], ["D","E"], ["D","F"], ["E","F"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "A",
+    "visibility_radius": 1
+}

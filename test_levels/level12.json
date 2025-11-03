@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 12: Forced Pre-Coloring Choice",
+    "description": "Pre-colored nodes constrain the rest of the graph significantly.",
+    "graph": {
+        "nodes": ["A", "B", "C", "D", "E"],
+        "edges": [["A","B"], ["A","C"], ["A","D"], ["A","E"], ["B","C"]]},
+    "pre_colored": {"B": "Red", "C": "Green"},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "A",
+    "visibility_radius": 1
+}

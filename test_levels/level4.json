@@ -1,0 +1,10 @@
+{
+    "name": "Test Case 4: Simple Linear Graph (Path Graph)",
+    "description": "A simple chain of nodes. Tests basic sequential coloring and movement. Should be easily 2-colorable.",
+    "graph": {
+        "nodes": ["P1", "P2", "P3", "P4", "P5", "P6"],
+        "edges": [["P1","P2"], ["P2","P3"], ["P3","P4"], ["P4","P5"], ["P5","P6"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green"],
+    "start_node": "P1",
+    "visibility_radius": 1}

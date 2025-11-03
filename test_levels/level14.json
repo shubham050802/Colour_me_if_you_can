@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 14: High Visibility Radius",
+    "description": "A standard graph, but the agent can see further, which should make the problem much easier.",
+    "graph": {
+        "nodes": ["A", "B", "C", "D", "E", "F", "G"],
+        "edges": [["A","B"], ["B","C"], ["C","D"], ["D","E"], ["E","F"], ["F","G"], ["G","A"], ["B","E"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "A",
+    "visibility_radius": 2
+}

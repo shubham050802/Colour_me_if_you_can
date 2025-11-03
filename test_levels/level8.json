@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 8: Wheel Graph (W5)",
+    "description": "A 5-cycle with a central hub. Contains triangles, requiring at least 3 colors.",
+    "graph": {
+        "nodes": ["Hub", "W1", "W2", "W3", "W4", "W5"],
+        "edges": [["W1","W2"], ["W2","W3"], ["W3","W4"], ["W4","W5"], ["W5","W1"],["Hub","W1"], ["Hub","W2"], ["Hub","W3"], ["Hub","W4"], ["Hub","W5"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue", "Yellow"],
+    "start_node": "Hub",
+    "visibility_radius": 1
+}

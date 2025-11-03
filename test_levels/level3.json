@@ -1,0 +1,10 @@
+{
+    "name": "Test Case 3: Complete Graph (K4 Clique)",
+    "description": "Every node is connected to every other node. Requires 4 colors and will test handling of high constraints.",
+    "graph": {
+        "nodes": ["K1", "K2", "K3", "K4"],
+        "edges": [["K1","K2"], ["K1","K3"], ["K1","K4"], ["K2","K3"], ["K2","K4"], ["K3","K4"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue", "Yellow"],
+    "start_node": "K1",
+    "visibility_radius": 1}

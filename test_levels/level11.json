@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 11: Many Colors Available (Easy)",
+    "description": "A simple graph with an excess of available colors. Should be solved with zero reassignments.",
+    "graph": {
+        "nodes": ["A", "B", "C", "D"],
+        "edges": [["A","B"], ["B","C"], ["C","D"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue", "Yellow", "Purple", "Orange"],
+    "start_node": "A",
+    "visibility_radius": 1
+}

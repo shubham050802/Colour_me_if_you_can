@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 17: Impossible Coloring",
+    "description": "A K4 clique with only 3 colors available. The agent should fail but not crash.",
+    "graph": {
+        "nodes": ["K1", "K2", "K3", "K4"],
+        "edges": [["K1","K2"], ["K1","K3"], ["K1","K4"], ["K2","K3"], ["K2","K4"], ["K3","K4"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "K1",
+    "visibility_radius": 1
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Test Case 5: Bipartite Graph",
+    "description": "A graph that can be colored with only two colors. Tests for optimal coloring.",
+    "graph": {
+        "nodes": ["U1", "U2", "U3", "V1", "V2", "V3"],
+        "edges": [["U1","V1"], ["U1","V2"], ["U2","V2"], ["U2","V3"], ["U3","V1"], ["U3","V3"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green"],
+    "start_node": "U1",
+    "visibility_radius": 1}

@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 15: Barbell Graph",
+    "description": "Two K3 cliques joined by a path. Tests movement between dense, constrained clusters.",
+    "graph": {
+        "nodes": ["L1", "L2", "L3", "M1", "M2", "R1", "R2", "R3"],
+        "edges": [["L1","L2"], ["L2","L3"], ["L3","L1"], ["L3","M1"], ["M1","M2"], ["M2","R1"],["R1","R2"], ["R2","R3"], ["R3","R1"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "M1",
+    "visibility_radius": 1
+}

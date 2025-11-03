@@ -1,0 +1,12 @@
+{
+    "name": "Test Case 6: Star Graph",
+    "description": "A central node connected to all others. Easily 2-colorable, tests exploration from a hub.",
+    "graph": {
+        "nodes": ["Center", "S1", "S2", "S3", "S4", "S5"],
+        "edges": [["Center","S1"], ["Center","S2"], ["Center","S3"], ["Center","S4"], ["Center","S5"]]},
+        "pre_colored": {
+            "Center": "Blue"},
+        "colors": ["Red", "Green", "Blue"],
+        "start_node": "S1",
+        "visibility_radius": 1
+}

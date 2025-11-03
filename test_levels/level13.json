@@ -1,0 +1,11 @@
+{
+    "name": "Test Case 13: Larger Graph (Grid-like)",
+    "description": "A 3x3 grid to test performance on a slightly larger problem.",
+    "graph": {
+        "nodes": ["N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "N9"],
+        "edges": [["N1","N2"], ["N2","N3"], ["N4","N5"], ["N5","N6"], ["N7","N8"], ["N8","N9"],["N1","N4"], ["N4","N7"], ["N2","N5"], ["N5","N8"], ["N3","N6"], ["N6","N9"]]},
+    "pre_colored": {},
+    "colors": ["Red", "Green", "Blue"],
+    "start_node": "N5",
+    "visibility_radius": 1
+}
